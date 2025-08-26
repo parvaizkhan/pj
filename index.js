@@ -3,4 +3,6 @@ window.onload = function () {
     button.addEventListener('click', function () {
         alert('Button clicked!');
     });
+
+    console.log('hurray')
 }
